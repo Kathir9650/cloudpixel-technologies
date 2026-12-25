@@ -5,6 +5,7 @@ import App from './App.jsx';
 import './styles/global.css';
 import './styles/animations.css';
 import './styles/responsive.css';
+import './styles/redesign.css';
 
 createRoot(document.getElementById('root')).render(
   <React.StrictMode><BrowserRouter><App /></BrowserRouter></React.StrictMode>

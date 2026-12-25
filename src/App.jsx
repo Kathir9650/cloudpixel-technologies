@@ -32,6 +32,7 @@ export default function App() {
       </AnimatePresence>
 
       <div className={`app-content-wrapper ${loading ? 'preloading' : 'loaded'}`}>
+        <a className="skip-link" href="#main-content">Skip to content</a>
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />
