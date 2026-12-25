@@ -18,7 +18,7 @@ const stats = [
 ];
 
 const partners = [
-  'Obsidian-tier design',
+  'Colourful modern design',
   'Cloud-native architecture',
   'Automated DevOps pipelines',
   'Transparent milestones',
@@ -27,7 +27,7 @@ const partners = [
 
 export default function Home() {
   return (
-    <main>
+    <main id="main-content">
       <Hero />
 
       {/* Trust strip */}

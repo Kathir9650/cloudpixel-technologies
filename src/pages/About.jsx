@@ -32,7 +32,7 @@ const teamStats = [
 
 export default function About() {
   return (
-    <main className="subpage">
+    <main id="main-content" className="subpage">
       {/* ── Subpage Hero ── */}
       <section className="subpage-hero section-pad">
         <div className="container">

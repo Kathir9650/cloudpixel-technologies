@@ -2,7 +2,7 @@ import { ShieldCheck, Lock, Eye, Database, Mail } from 'lucide-react';
 
 export default function Privacy() {
   return (
-    <main className="subpage">
+    <main id="main-content" className="subpage">
       <section className="subpage-hero section-pad">
         <div className="container legal-copy">
           <span className="eyebrow">LEGAL &amp; COMPLIANCE</span>
