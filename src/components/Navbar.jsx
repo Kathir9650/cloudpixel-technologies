@@ -46,7 +46,7 @@ export default function Navbar() {
           </div>
         </Link>
 
-        <nav className={open ? 'nav-links open' : 'nav-links'}>
+        <nav id="primary-navigation" aria-label="Primary" className={open ? 'nav-links open' : 'nav-links'}>
           <a href="/#services" onClick={close}>Services</a>
           <a href="/#work" onClick={close}>Case Studies</a>
           <a href="/#pricing" onClick={close}>Pricing</a>
@@ -63,7 +63,9 @@ export default function Navbar() {
           <button
             className="menu-toggle"
             onClick={() => setOpen(!open)}
-            aria-label="Toggle Navigation Menu"
+            aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={open}
+            aria-controls="primary-navigation"
           >
             {open ? <X size={24} /> : <Menu size={24} />}
           </button>

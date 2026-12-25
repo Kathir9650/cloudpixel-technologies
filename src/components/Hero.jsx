@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
-  ArrowUpRight, Play, Code2, Cloud, Workflow, Sparkles, Check, Copy, Terminal, Shield, Zap
+  ArrowUpRight, MessageCircle, Code2, Cloud, Workflow, Check, Copy, Shield, Zap
 } from 'lucide-react';
 
 const stats = [
@@ -87,7 +87,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
           >
             <span className="pulse-dot" />
-            ENTERPRISE DIGITAL STUDIO · WEB · CLOUD · DEVOPS
+            WEB · CLOUD · DEVOPS — BUILD. INNOVATE. DEPLOY.
           </motion.div>
 
           <motion.h1
@@ -95,8 +95,8 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
           >
-            Engineering bold ideas into{' '}
-            <span className="gradient-text">digital masterworks.</span>
+            Websites, cloud &amp; DevOps that{' '}
+            <span className="gradient-text">help your business grow.</span>
           </motion.h1>
 
           <motion.p
@@ -105,7 +105,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
           >
-            From high-conversion web applications to battle-hardened AWS cloud architecture and automated CI/CD pipelines — CloudPixel Technologies is your elite engineering partner for rapid, scalable digital growth.
+            CloudPixel Technologies designs colourful, fast websites and web apps, sets up AWS cloud infrastructure, and automates CI/CD pipelines — with <strong>budget-friendly plans starting at ₹2,999</strong>, clear scope, and direct support on WhatsApp.
           </motion.p>
 
           <motion.div
@@ -114,11 +114,19 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
           >
-            <a className="btn btn-primary" href="#contact">
-              <Sparkles size={16} /> Start Your Project <ArrowUpRight size={16} />
+            <a
+              className="btn btn-whatsapp"
+              href="https://wa.me/919650515004?text=Hi%20CloudPixel%20Technologies%2C%20I%20would%20like%20to%20discuss%20a%20project."
+              target="_blank"
+              rel="noreferrer"
+            >
+              <MessageCircle size={17} /> Chat on WhatsApp
+            </a>
+            <a className="btn btn-primary" href="#pricing">
+              View Pricing <ArrowUpRight size={16} />
             </a>
             <a className="btn btn-ghost" href="#work">
-              <Play size={14} fill="currentColor" /> View Case Studies
+              View Case Studies
             </a>
           </motion.div>
 

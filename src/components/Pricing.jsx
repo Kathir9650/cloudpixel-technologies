@@ -5,7 +5,7 @@ const plans = [
     name: 'Launch',
     icon: Zap,
     iconColor: 'var(--accent-2)',
-    price: '₹4,999',
+    price: '₹2,999',
     sub: 'starting from',
     desc: 'The perfect digital launchpad for a new or small business that wants a professional online presence fast.',
     items: [
@@ -22,7 +22,7 @@ const plans = [
     name: 'Growth',
     icon: Star,
     iconColor: '#c084fc',
-    price: '₹9,999',
+    price: '₹5,999',
     sub: 'starting from',
     desc: 'More room to tell your story, generate more enquiries, and make a lasting impression on every visitor.',
     items: [
@@ -39,7 +39,7 @@ const plans = [
     name: 'Premium',
     icon: Crown,
     iconColor: '#f59e0b',
-    price: '₹19,999+',
+    price: '₹11,999+',
     sub: 'starting from',
     desc: 'A fully tailored digital experience for ambitious businesses with advanced functionality and performance needs.',
     items: [
